@@ -74,4 +74,48 @@ Designed an interactive dashboard with:
 4. Enhanced user experience with interactive visuals.
 
 ## Dashboard Interactive
-- <a href="
+- <a href="https://github.com/ayyappanmani05555-source/NETFLIX.dashboard/blob/main/netfilix%20aypzz.csv.pbix">Dashboard View<a/>
+
+## Project Insights
+## Content Distribution
+1. Movies account for the majority of Netflix's content library, while TV Shows represent a smaller but steadily growing segment.
+## Global Reach
+1. The United States contributes the highest number of titles, followed by India, the United Kingdom, Canada, and Japan.
+## Genre Analysis
+1. Drama, International Movies, Comedy, and Documentaries dominate the platform, indicating strong user demand for diverse entertainment.
+## Content Ratings
+1. TV-MA and TV-14 are the most common maturity ratings, highlighting Netflix's focus on adult and young-adult audiences.
+## Release Trends
+1. Content production increased significantly after 2015, reflecting Netflix's aggressive expansion strategy and investment in original programming.
+## Content Addition Trends
+1. The number of titles added to Netflix grew rapidly between 2017 and 2020, demonstrating continuous platform growth.
+## Duration Analysis
+1. Most movies have a runtime between 80–120 minutes, while TV shows commonly span 1–3 seasons.
+## Regional Insights
+1. International content has grown substantially, emphasizing Netflix's strategy of producing localized content for global audiences.
+## Interactive Dashboard Benefits
+1. Users can instantly filter data by country, genre, release year, rating, and content type to explore personalized insights.
+
+## Tools & Technologies
+1.Microsoft Excel
+2. Microsoft Power BI
+3. Power Query
+4. DAX (Data Analysis Expressions)
+5. Data Visualization
+6. Business Intelligence
+7. Data Cleaning
+8. Dashboard Design
+
+## Business Impact
+
+This dashboard enables stakeholders to:
+
+1. Understand Netflix's content portfolio at a glance.
+2. Identify content trends across years and regions.
+3. Evaluate genre popularity and audience preferences.
+4. Analyze content growth and expansion strategies.
+5. Support data-driven decisions for content acquisition and production planning.
+6. Improve reporting efficiency through interactive visualizations.
+
+## Final Conclusion
+The Netflix Dashboard using Excel and Power BI demonstrates how raw entertainment data can be transformed into meaningful business intelligence through effective data preparation, modeling, and visualization. By leveraging Excel for data cleaning and Power BI for advanced analytics, the dashboard provides actionable insights into Netflix's content distribution, regional expansion, genre popularity, release trends, and audience targeting. This project showcases practical expertise in data analytics, dashboard development, DAX, Power Query, and storytelling with data, making it a strong portfolio project for Data Analyst and Business Intelligence roles.
