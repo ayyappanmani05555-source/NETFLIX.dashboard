@@ -1,8 +1,8 @@
 # NETFLIX.dashboard
-## Project objective
+## 1. Project objective
 The primary objective of this project is to analyze Netflix's content library using Microsoft Excel and Power BI to uncover meaningful insights about movies and TV shows. The dashboard helps users explore content distribution across countries, genres, ratings, release years, and durations while enabling interactive filtering and data-driven decision-making. This project demonstrates strong skills in data cleaning, transformation, visualization, and business intelligence reporting.
 
-## Dataset used
+## 2. Dataset used
 - <a href="https://github.com/ayyappanmani05555-source/NETFLIX.dashboard/blob/main/netfilix.csv.xlsx">Dataset<a/>
 
 ## KPIs Questions
@@ -22,7 +22,7 @@ The primary objective of this project is to analyze Netflix's content library us
 14. Which content rating is the least common in the dataset?
 15. What insights can be derived from the distribution of Netflix content by country, genre, rating, and release year?
 
-## Project process
+## 3. Project process
 ## Data Collection 
 1. Imported the Netflix Titles dataset from a CSV file.
 2. Verified data quality and identified missing values, duplicates, and inconsistent records.
@@ -73,10 +73,10 @@ Designed an interactive dashboard with:
 3. Added intuitive navigation.
 4. Enhanced user experience with interactive visuals.
 
-## Dashboard Interactive
+## 4. Dashboard Interactive
 - <a href="https://github.com/ayyappanmani05555-source/NETFLIX.dashboard/blob/main/netfilix%20aypzz.csv.pbix">Dashboard View<a/>
 
-## Project Insights
+## 5. Project Insights
 ## Content Distribution
 1. Movies account for the majority of Netflix's content library, while TV Shows represent a smaller but steadily growing segment.
 ## Global Reach
@@ -106,7 +106,7 @@ Designed an interactive dashboard with:
 7. Data Cleaning
 8. Dashboard Design
 
-## Business Impact
+## 6. Business Impact
 
 This dashboard enables stakeholders to:
 
@@ -117,5 +117,5 @@ This dashboard enables stakeholders to:
 5. Support data-driven decisions for content acquisition and production planning.
 6. Improve reporting efficiency through interactive visualizations.
 
-## Final Conclusion
+## 7. Final Conclusion
 The Netflix Dashboard using Excel and Power BI demonstrates how raw entertainment data can be transformed into meaningful business intelligence through effective data preparation, modeling, and visualization. By leveraging Excel for data cleaning and Power BI for advanced analytics, the dashboard provides actionable insights into Netflix's content distribution, regional expansion, genre popularity, release trends, and audience targeting. This project showcases practical expertise in data analytics, dashboard development, DAX, Power Query, and storytelling with data, making it a strong portfolio project for Data Analyst and Business Intelligence roles.
